@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Everyday Health</title>
+<meta name="description" content="Get in touch with Everyday Health about membership plans or provider matching." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1 id="contact-heading"></h1>
+      <p id="contact-subheading"></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container contact-layout">
+      <div class="contact-form">
+        <div class="form-success" id="form-success"></div>
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required />
+            <div class="form-error">Please enter your name.</div>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required />
+            <div class="form-error">Please enter a valid email address.</div>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone number (optional)</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+          <div class="form-row">
+            <label for="interest-select">I'm interested in</label>
+            <select id="interest-select" name="interest" required>
+              <option value="">Select an option</option>
+            </select>
+            <div class="form-error">Please select an option.</div>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <div class="form-error">Please enter a message.</div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+      </div>
+
+      <div id="contact-info-root"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
